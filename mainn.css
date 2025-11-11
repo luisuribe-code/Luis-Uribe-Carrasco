@@ -1,0 +1,78 @@
+/* --- Encabezado --- */
+.Arriba {
+    background-color: rgb(51, 51, 204);
+    text-align: center;
+    color: white;
+    font-family: 'Gill Sans', Calibri, sans-serif;
+    padding: 10px 0;
+}
+
+.Casillas a {
+    background-color: #f7f8f8; 
+    color: black;              
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 10px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.Casillas a:hover {
+    background-color: #1fade6; 
+    transform: scale(1.05);
+}
+
+/* --- Nombre principal --- */
+.nombre {
+    margin: 20px auto;
+    text-align: center;
+    color: black;
+    font-family: 'Gill Sans', Calibri, sans-serif;
+}
+
+/* --- Contenedor de burbujas --- */
+.contenedor-burbujas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 25px;           /* 💥 burbujas más juntas horizontal y verticalmente */
+    margin-top: 30px;
+    margin-left: 120px;       /* 💥 desplazado más a la izquierda */
+    max-width: 850px;         /* 💥 límite para no ocupar todo el ancho */
+    justify-content: start;
+    align-items: start;
+}
+
+/* --- Burbujas individuales --- */
+.Burbuja {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    width: 340px;             /* 💥 ligeramente más angostas */
+    padding: 18px;
+    border: 2px solid #2e2dd6;
+    font-family: "Segoe UI", sans-serif;
+    line-height: 1.5;
+    color: #333;
+    text-align: left;
+}
+
+.Burbuja:hover {
+    transform: none;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Títulos dentro de burbujas --- */
+.Burbuja h2 {
+    text-align: center;
+    color: #2e2dd6;
+    margin-bottom: 8px;
+    font-size: 17px;
+}
+
+/* --- Texto --- */
+.Burbuja p {
+    font-size: 14px;
+    color: #333;
+}
